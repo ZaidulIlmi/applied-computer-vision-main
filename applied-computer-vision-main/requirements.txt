@@ -1,0 +1,36 @@
+# ============================================================
+# requirements.txt — Modul 2 Machine Learning
+# Python 3.11.x (DIREKOMENDASIKAN)
+#
+# CARA INSTALL:
+#   pip install -r requirements.txt
+#
+# Jika ada error torch, install manual dulu:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   lalu pip install -r requirements.txt
+# ============================================================
+
+# ── Core Deep Learning (Lab 1, Lab 2) ──────────────────────
+torch
+torchvision
+
+# ── Computer Vision ─────────────────────────────────────────
+opencv-python
+
+# ── Data & Numerik ──────────────────────────────────────────
+numpy
+matplotlib
+
+# ── Face Recognition (Lab 3, Lab 4) ─────────────────────────
+insightface
+onnxruntime
+
+# ── Liveness Detection (Lab 4) ──────────────────────────────
+mediapipe
+
+# ── API Backend (Lab 2) ──────────────────────────────────────
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+pillow
